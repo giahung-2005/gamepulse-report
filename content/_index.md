@@ -7,21 +7,19 @@ chapter: false
 
 # GamePulse Internship Report
 ### Student Information:
-&emsp; **Full Name:** `<your full name>`
+&emsp; **Full Name:** Nguyen Gia Hung
 
-&emsp; **University / Major / Class:** `<fill in>`
+&emsp; **University:** Greenwich Vietnam
+
+&emsp; **Major:** Computing
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** `<start date>` to `<end date>`
+&emsp; **Internship Duration:** October 10, 2026 to December 30, 2026
 
 &emsp; **Project:** GamePulse - Game Data Intelligence & Analytics Platform ([production site](https://pjgamepulse.duckdns.org), [source code](https://github.com/KayMeo/Project-GamePulse))
-
-{{% notice note %}}
-Personal details are left as placeholders on purpose. Fill them in before publishing, and do not publish a phone number or personal email address on a public site.
-{{% /notice %}}
 
 ### Report Content
 

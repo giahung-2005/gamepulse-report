@@ -7,21 +7,19 @@ chapter: false
 
 # Báo cáo thực tập GamePulse
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** `<họ và tên của bạn>`
+&emsp; **Họ và tên:** Nguyễn Gia Hùng
 
-&emsp; **Trường / Ngành / Lớp:** `<điền vào>`
+&emsp; **Trường:** Greenwich Vietnam
+
+&emsp; **Ngành:** Computing
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Việt Nam
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Thời gian thực tập:** từ `<ngày bắt đầu>` đến `<ngày kết thúc>`
+&emsp; **Thời gian thực tập:** từ 10/10/2026 đến 30/12/2026
 
 &emsp; **Dự án:** GamePulse - Nền tảng phân tích dữ liệu game ([website production](https://pjgamepulse.duckdns.org), [mã nguồn](https://github.com/KayMeo/Project-GamePulse))
-
-{{% notice note %}}
-Thông tin cá nhân được để trống có chủ đích. Hãy điền trước khi đăng, và không đăng số điện thoại hay email cá nhân lên site công khai.
-{{% /notice %}}
 
 ### Nội dung báo cáo
 
