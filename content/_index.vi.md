@@ -7,8 +7,6 @@ chapter: false
 
 # Báo cáo thực tập GamePulse
 
-<img src="/gamepulse-report/images/avatar.png" alt="Ảnh cá nhân" width="200">
-
 ### Thông tin sinh viên
 
 &emsp; **Họ và tên:** Nguyễn Gia Hùng
@@ -26,6 +24,8 @@ chapter: false
 &emsp; **Điện thoại:** 0966455096
 
 &emsp; **Email:** nguyentrinhgiahung1983@gmail.com
+
+<img src="/images/avatar.png" alt="Ảnh cá nhân" width="200">
 
 ### Về dự án
 

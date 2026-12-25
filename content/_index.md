@@ -7,8 +7,6 @@ chapter: false
 
 # GamePulse Internship Report
 
-<img src="/gamepulse-report/images/avatar.png" alt="Profile photo" width="200">
-
 ### Student information
 
 &emsp; **Full name:** Nguyen Gia Hung
@@ -26,6 +24,8 @@ chapter: false
 &emsp; **Phone:** 0966455096
 
 &emsp; **Email:** nguyentrinhgiahung1983@gmail.com
+
+<img src="/images/avatar.png" alt="Profile photo" width="200">
 
 ### About the project
 
