@@ -34,5 +34,3 @@ This journal covers the internship from **October 10, 2026 to December 30, 2026*
 
 **Week 11** (19/12 - 25/12): [Week 11](1.11-week11/)
 
-**Week 12** (26/12 - 30/12): [Week 12](1.12-week12/)
-
