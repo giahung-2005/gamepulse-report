@@ -1,4 +1,5 @@
 baseURL = "https://giahung-2005.github.io/gamepulse-report/"
+buildFuture = true
 relativeURLs = false
 # Prefix site-relative URLs such as /images/... with baseURL so assets work
 # when this project site is served from a repository subpath.
