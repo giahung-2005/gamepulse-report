@@ -20,6 +20,7 @@ Only the rows backed by project evidence are filled in. Add the rest of the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
+| 14/12 | Started the admin page in the project repository (first commit). | Git commit `8092104` |
 | 18/12 | Admin UI build present on the production server (`/admin/`). | `Last-Modified` header of `/admin/` |
 
 ## Results
