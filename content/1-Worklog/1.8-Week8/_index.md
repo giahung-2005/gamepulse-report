@@ -1,25 +1,26 @@
 ---
 title: "Week 8 Worklog"
-date: 2026-12-04
+date: 2026-12-11
 weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-**28/11/2026 - 04/12/2026**
+**05/12/2026 - 11/12/2026**
 
 ## Week objectives
 
-- Study serverless data analytics on AWS
+- Plan the Admin Dashboard: roles, permissions and audit log
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| 28/11 - 04/12 | Studied AWS Glue Data Catalog and external tables. | AWS Glue |
-| 28/11 - 04/12 | Studied Amazon Athena and how query cost is calculated. | Amazon Athena |
+| 05/12 - 11/12 | Planned the three roles: Viewer, Operator and Admin. | Project planning documents |
+| 05/12 - 11/12 | Studied how to limit a database user to one schema. | PostgreSQL privileges |
+| 05/12 | Attended the NTQ x AWS FCAJ Community Meetup at the AWS Office in Hanoi. | [Event 4.1](../../4-eventparticipated/4.1-event1/) |
 
 ## Results
 
-- I understand how Athena queries files in S3 without a database server.
-- I know Athena cost depends on the data scanned.
+- I had a plan for the roles and database permissions before building.
+- I heard how engineers design systems and bring them to production on AWS.

@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During the internship from 10 October to 30 December 2026, I joined the First Cloud AI Journey program and worked on GamePulse, a data platform for the PC game market. My part was the Admin Dashboard, serverless analytics, permissions and cost control. This page looks back at what I did, what I learned and what I still need to work on.
+During the internship from 17 October to 30 December 2026, I joined the First Cloud AI Journey program and worked on GamePulse, a data platform for the PC game market. My part was the Admin Dashboard, serverless analytics, permissions and cost control. This page looks back at what I did, what I learned and what I still need to work on.
 
 I rated myself on three levels: Good, Fair and Average. The evidence comes from my work in this report.
 

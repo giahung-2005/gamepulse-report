@@ -1,25 +1,25 @@
 ---
 title: "Week 3 Worklog"
-date: 2026-10-30
+date: 2026-11-06
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-**24/10/2026 - 30/10/2026**
+**31/10/2026 - 06/11/2026**
 
 ## Week objectives
 
-- Understand networking and virtual servers on AWS
+- Study storage, monitoring and cost control
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| 24/10 - 30/10 | Studied VPC subnets, route tables, internet gateways and security groups. | Amazon VPC |
-| 24/10 - 30/10 | Studied EC2 and how to connect to an instance. | Amazon EC2 |
+| 31/10 - 06/11 | Studied Amazon S3 buckets, objects and permissions. | Amazon S3 |
+| 31/10 - 06/11 | Studied CloudWatch and AWS Budgets. | CloudWatch, AWS Budgets |
 
 ## Results
 
-- I understand the difference between public and private subnets.
-- I understand how security groups control access to servers and databases.
+- I understand how S3 organises data in buckets and objects.
+- I know how resources and costs are tracked on AWS.

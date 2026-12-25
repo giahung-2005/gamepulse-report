@@ -1,26 +1,25 @@
 ---
 title: "Week 9 Worklog"
-date: 2026-12-11
+date: 2026-12-18
 weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-**05/12/2026 - 11/12/2026**
+**12/12/2026 - 18/12/2026**
 
 ## Week objectives
 
-- Plan the Admin Dashboard: roles, permissions and audit log
+- Build the Admin Dashboard
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| 05/12 - 11/12 | Planned the three roles: Viewer, Operator and Admin. | Project planning documents |
-| 05/12 - 11/12 | Studied how to limit a database user to one schema. | PostgreSQL privileges |
-| 05/12 | Attended the NTQ x AWS FCAJ Community Meetup at the AWS Office in Hanoi. | [Event 4.1](../../4-eventparticipated/4.1-event1/) |
+| 14/12 | Started the admin page in the project repository (first commit). | Git commit `8092104` |
+| 12/12 - 18/12 | Built the database schema, API, account command line tool and Vue interface with Viewer, Operator and Admin roles. | [Workshop 5.6](../../5-workshop/5.6-admin-access/) |
+| 18/12 | Admin UI build present on the production server (`/admin/`). | `Last-Modified` header of `/admin/` |
 
 ## Results
 
-- I had a plan for the roles and database permissions before building.
-- I heard how engineers design systems and bring them to production on AWS.
+- The Admin Dashboard has three roles, an audit log and its own restricted database user.

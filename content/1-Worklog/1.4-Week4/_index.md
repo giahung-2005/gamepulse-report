@@ -1,25 +1,27 @@
 ---
 title: "Week 4 Worklog"
-date: 2026-11-06
+date: 2026-11-13
 weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-**31/10/2026 - 06/11/2026**
+**07/11/2026 - 13/11/2026**
 
 ## Week objectives
 
-- Study storage, monitoring and cost control
+- Study relational databases on AWS
+- Get familiar with Docker
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| 31/10 - 06/11 | Studied Amazon S3 buckets, objects and permissions. | Amazon S3 |
-| 31/10 - 06/11 | Studied CloudWatch and AWS Budgets. | CloudWatch, AWS Budgets |
+| 07/11 - 13/11 | Studied Amazon RDS and PostgreSQL. | Amazon RDS |
+| 07/11 - 13/11 | Reviewed SQL, primary keys, foreign keys and table design. | PostgreSQL |
+| 07/11 - 13/11 | Studied Docker images and containers. | Docker |
 
 ## Results
 
-- I understand how S3 organises data in buckets and objects.
-- I know how resources and costs are tracked on AWS.
+- I reviewed table design for the project database.
+- I understand the difference between an image and a container.

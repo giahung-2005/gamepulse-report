@@ -1,24 +1,25 @@
 ---
 title: "Week 2 Worklog"
-date: 2026-10-23
+date: 2026-10-30
 weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-**17/10/2026 - 23/10/2026**
+**24/10/2026 - 30/10/2026**
 
 ## Week objectives
 
-- Understand how access is managed on AWS
+- Understand networking and virtual servers on AWS
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| 17/10 - 23/10 | Studied IAM users, groups, roles and policies. | AWS IAM |
-| 17/10 - 23/10 | Studied the least privilege principle and MFA. | IAM best practices |
+| 24/10 - 30/10 | Studied VPC subnets, route tables, internet gateways and security groups. | Amazon VPC |
+| 24/10 - 30/10 | Studied EC2 and how to connect to an instance. | Amazon EC2 |
 
 ## Results
 
-- I understand the difference between users, roles and policies. I used this later for the project permissions.
+- I understand the difference between public and private subnets.
+- I understand how security groups control access to servers and databases.

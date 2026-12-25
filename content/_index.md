@@ -19,7 +19,7 @@ chapter: false
 
 &emsp; **Internship position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship period:** October 10, 2026 to December 30, 2026
+&emsp; **Internship period:** October 17, 2026 to December 30, 2026
 
 &emsp; **Phone:** 0966455096
 

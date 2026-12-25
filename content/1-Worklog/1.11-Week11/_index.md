@@ -1,28 +1,26 @@
 ---
 title: "Week 11 Worklog"
-date: 2026-12-25
+date: 2026-12-30
 weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-**19/12/2026 - 25/12/2026**
+**26/12/2026 - 30/12/2026**
 
 ## Week objectives
 
-- Run serverless analytics on the project data
-- Check the Admin Dashboard and write the report
+- Finish and submit the internship report
+- Complete the open items of my part
 
-## Tasks completed during the week
+## Planned tasks
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| 21/12 | Exported the 1,000-game snapshot (98,582 bytes) to S3, created the Glue table, ran the top-10 players and discount queries in Athena. | [Workshop 5.4](../../5-workshop/5.4-serverless-analytics/) |
-| 22/12 | Read-only production checks of the Admin API and UI. | [Workshop 5.6.4](../../5-workshop/5.6-admin-access/5.6.4-verify-admin/) |
-| 22/12 - 25/12 | Wrote the workshop, three blog posts and the Hugo report site. | [Blogs](../../3-blogsposted/) |
+| 26/12 - 30/12 | Review the worklog, self-assessment and feedback, then submit the report. | This report |
+| 26/12 - 30/12 | Run the AWS console steps of the workshop and record the results. | [Workshop](../../5-workshop/) |
+| 26/12 - 30/12 | Test the retry flow end to end. | [Workshop 5.6](../../5-workshop/5.6-admin-access/) |
 
-## Results
+## Expected results
 
-- Athena returned results from the 1,000-game snapshot.
-- 25 admin integration tests pass locally.
-- The IAM operator policy, Athena workgroup and budgets are written as proposals and not created yet.
+- These are planned tasks and targets, not finished work.
