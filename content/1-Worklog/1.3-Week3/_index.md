@@ -6,22 +6,20 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-{{% notice warning %}}
-This week has no description yet. Fill in the objectives, tasks and results from your own notes, then remove this box.
-{{% /notice %}}
-
 **24/10/2026 - 30/10/2026**
 
 ## Week objectives
 
-- `<fill in>`
+- Understand networking and virtual servers on AWS
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| `<dd/mm>` | `<fill in>` | `<fill in>` |
+| 24/10 - 30/10 | Studied VPC subnets, route tables, internet gateways and security groups. | Amazon VPC |
+| 24/10 - 30/10 | Studied EC2 and how to connect to an instance. | Amazon EC2 |
 
 ## Results
 
-- `<fill in>`
+- I understand the difference between public and private subnets.
+- I understand how security groups control access to servers and databases.

@@ -6,22 +6,19 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-{{% notice warning %}}
-Tuần này chưa có mô tả. Hãy điền mục tiêu, công việc và kết quả từ ghi chép của bạn, rồi xoá khung này.
-{{% /notice %}}
-
 **17/10/2026 - 23/10/2026**
 
 ## Mục tiêu tuần
 
-- `<điền vào>`
+- Hiểu cách quản lý quyền truy cập trên AWS
 
 ## Công việc đã thực hiện
 
 | Ngày | Công việc | Tài liệu / bằng chứng |
 | --- | --- | --- |
-| `<dd/mm>` | `<điền vào>` | `<điền vào>` |
+| 17/10 - 23/10 | Tìm hiểu IAM user, group, role và policy. | AWS IAM |
+| 17/10 - 23/10 | Tìm hiểu nguyên tắc cấp quyền tối thiểu và MFA. | IAM best practices |
 
 ## Kết quả
 
-- `<điền vào>`
+- Hiểu sự khác nhau giữa user, role và policy. Kiến thức này được dùng lại ở phần phân quyền của dự án.

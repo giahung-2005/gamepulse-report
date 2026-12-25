@@ -6,22 +6,20 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-{{% notice warning %}}
-Tuần này chưa có mô tả. Hãy điền mục tiêu, công việc và kết quả từ ghi chép của bạn, rồi xoá khung này.
-{{% /notice %}}
-
 **24/10/2026 - 30/10/2026**
 
 ## Mục tiêu tuần
 
-- `<điền vào>`
+- Hiểu mạng và máy chủ ảo trên AWS
 
 ## Công việc đã thực hiện
 
 | Ngày | Công việc | Tài liệu / bằng chứng |
 | --- | --- | --- |
-| `<dd/mm>` | `<điền vào>` | `<điền vào>` |
+| 24/10 - 30/10 | Tìm hiểu subnet, route table, internet gateway và security group trong VPC. | Amazon VPC |
+| 24/10 - 30/10 | Tìm hiểu EC2 và cách kết nối vào instance. | Amazon EC2 |
 
 ## Kết quả
 
-- `<điền vào>`
+- Hiểu sự khác nhau giữa public subnet và private subnet.
+- Hiểu cách security group kiểm soát truy cập vào máy chủ và cơ sở dữ liệu.

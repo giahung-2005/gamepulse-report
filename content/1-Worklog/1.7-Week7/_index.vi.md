@@ -6,22 +6,20 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-{{% notice warning %}}
-Tuần này chưa có mô tả. Hãy điền mục tiêu, công việc và kết quả từ ghi chép của bạn, rồi xoá khung này.
-{{% /notice %}}
-
 **21/11/2026 - 27/11/2026**
 
 ## Mục tiêu tuần
 
-- `<điền vào>`
+- Tìm hiểu công cụ cần cho Admin Dashboard
 
 ## Công việc đã thực hiện
 
 | Ngày | Công việc | Tài liệu / bằng chứng |
 | --- | --- | --- |
-| `<dd/mm>` | `<điền vào>` | `<điền vào>` |
+| 21/11 - 27/11 | Tìm hiểu Express và TypeScript để viết API. | Express |
+| 21/11 - 27/11 | Tìm hiểu Vue 3 và Vite để làm giao diện. | Vue, Vite |
 
 ## Kết quả
 
-- `<điền vào>`
+- Hiểu cách tổ chức một API bằng Express và TypeScript.
+- Hiểu cách giao diện Vue gọi API.

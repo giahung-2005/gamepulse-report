@@ -6,22 +6,20 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-{{% notice warning %}}
-This week has no description yet. Fill in the objectives, tasks and results from your own notes, then remove this box.
-{{% /notice %}}
-
 **31/10/2026 - 06/11/2026**
 
 ## Week objectives
 
-- `<fill in>`
+- Study storage, monitoring and cost control
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| `<dd/mm>` | `<fill in>` | `<fill in>` |
+| 31/10 - 06/11 | Studied Amazon S3 buckets, objects and permissions. | Amazon S3 |
+| 31/10 - 06/11 | Studied CloudWatch and AWS Budgets. | CloudWatch, AWS Budgets |
 
 ## Results
 
-- `<fill in>`
+- I understand how S3 organises data in buckets and objects.
+- I know how resources and costs are tracked on AWS.

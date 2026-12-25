@@ -6,22 +6,20 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-{{% notice warning %}}
-This week has no description yet. Fill in the objectives, tasks and results from your own notes, then remove this box.
-{{% /notice %}}
-
 **10/10/2026 - 16/10/2026**
 
 ## Week objectives
 
-- `<fill in>`
+- Get to know the First Cloud AI Journey program
+- Get started with AWS
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| `<dd/mm>` | `<fill in>` | `<fill in>` |
+| 10/10 - 16/10 | Read the program rules and how to report progress. | First Cloud AI Journey |
+| 10/10 - 16/10 | Explored the AWS Management Console and how to choose a region. | AWS Console |
 
 ## Results
 
-- `<fill in>`
+- I can find a service and select a region in the AWS Console.

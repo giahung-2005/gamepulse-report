@@ -6,22 +6,20 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-{{% notice warning %}}
-Tuần này chưa có mô tả. Hãy điền mục tiêu, công việc và kết quả từ ghi chép của bạn, rồi xoá khung này.
-{{% /notice %}}
-
 **10/10/2026 - 16/10/2026**
 
 ## Mục tiêu tuần
 
-- `<điền vào>`
+- Làm quen với chương trình First Cloud AI Journey
+- Bắt đầu làm quen với AWS
 
 ## Công việc đã thực hiện
 
 | Ngày | Công việc | Tài liệu / bằng chứng |
 | --- | --- | --- |
-| `<dd/mm>` | `<điền vào>` | `<điền vào>` |
+| 10/10 - 16/10 | Đọc quy định chương trình và cách báo cáo tiến độ. | First Cloud AI Journey |
+| 10/10 - 16/10 | Tìm hiểu AWS Management Console và cách chọn region. | AWS Console |
 
 ## Kết quả
 
-- `<điền vào>`
+- Tìm được dịch vụ và chọn đúng region trên AWS Console.

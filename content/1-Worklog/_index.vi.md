@@ -6,10 +6,6 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-Các trang tuần bên dưới là khung mẫu. Chỉ tuần 10 và 11 có dòng dựa trên bằng chứng dự án. Hãy điền phần còn lại từ ghi chép của bạn.
-{{% /notice %}}
-
 Nhật ký này ghi lại kỳ thực tập từ **10/10/2026 đến 30/12/2026**.
 
 **Tuần 1** (10/10 - 16/10): [Tuần 1](1.1-week1/)

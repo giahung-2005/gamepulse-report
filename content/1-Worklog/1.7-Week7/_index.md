@@ -6,22 +6,20 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-{{% notice warning %}}
-This week has no description yet. Fill in the objectives, tasks and results from your own notes, then remove this box.
-{{% /notice %}}
-
 **21/11/2026 - 27/11/2026**
 
 ## Week objectives
 
-- `<fill in>`
+- Study the tools needed for the Admin Dashboard
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| `<dd/mm>` | `<fill in>` | `<fill in>` |
+| 21/11 - 27/11 | Studied Express and TypeScript for writing APIs. | Express |
+| 21/11 - 27/11 | Studied Vue 3 and Vite for building the interface. | Vue, Vite |
 
 ## Results
 
-- `<fill in>`
+- I understand how an API is organised with Express and TypeScript.
+- I understand how a Vue interface calls an API.

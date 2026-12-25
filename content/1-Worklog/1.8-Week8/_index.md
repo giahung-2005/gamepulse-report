@@ -6,22 +6,20 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-{{% notice warning %}}
-This week has no description yet. Fill in the objectives, tasks and results from your own notes, then remove this box.
-{{% /notice %}}
-
 **28/11/2026 - 04/12/2026**
 
 ## Week objectives
 
-- `<fill in>`
+- Study serverless data analytics on AWS
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| `<dd/mm>` | `<fill in>` | `<fill in>` |
+| 28/11 - 04/12 | Studied AWS Glue Data Catalog and external tables. | AWS Glue |
+| 28/11 - 04/12 | Studied Amazon Athena and how query cost is calculated. | Amazon Athena |
 
 ## Results
 
-- `<fill in>`
+- I understand how Athena queries files in S3 without a database server.
+- I know Athena cost depends on the data scanned.

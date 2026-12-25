@@ -6,22 +6,22 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-{{% notice warning %}}
-Tuần này chưa có mô tả. Hãy điền mục tiêu, công việc và kết quả từ ghi chép của bạn, rồi xoá khung này.
-{{% /notice %}}
-
 **07/11/2026 - 13/11/2026**
 
 ## Mục tiêu tuần
 
-- `<điền vào>`
+- Tìm hiểu cơ sở dữ liệu quan hệ trên AWS
+- Làm quen với Docker
 
 ## Công việc đã thực hiện
 
 | Ngày | Công việc | Tài liệu / bằng chứng |
 | --- | --- | --- |
-| `<dd/mm>` | `<điền vào>` | `<điền vào>` |
+| 07/11 - 13/11 | Tìm hiểu Amazon RDS và PostgreSQL. | Amazon RDS |
+| 07/11 - 13/11 | Ôn lại SQL, khoá chính, khoá ngoại và thiết kế bảng. | PostgreSQL |
+| 07/11 - 13/11 | Tìm hiểu image và container trong Docker. | Docker |
 
 ## Kết quả
 
-- `<điền vào>`
+- Ôn lại cách thiết kế bảng để áp dụng cho cơ sở dữ liệu dự án.
+- Hiểu sự khác nhau giữa image và container.

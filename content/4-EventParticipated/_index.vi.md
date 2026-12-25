@@ -6,6 +6,6 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-Chưa liệt kê sự kiện nào vì các file dự án không ghi nhận sự kiện nào. Hãy thêm mỗi sự kiện một trang tại đây (tên, ngày, điều đã học).
-{{% /notice %}}
+| Sự kiện | Ngày | Địa điểm | Vai trò |
+| --- | --- | --- | --- |
+| [NTQ x AWS FCAJ Community Meetup](4.1-event1/) | 05/12/2026 | AWS Office, Hà Nội | Người tham dự |

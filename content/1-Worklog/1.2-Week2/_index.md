@@ -6,22 +6,19 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-{{% notice warning %}}
-This week has no description yet. Fill in the objectives, tasks and results from your own notes, then remove this box.
-{{% /notice %}}
-
 **17/10/2026 - 23/10/2026**
 
 ## Week objectives
 
-- `<fill in>`
+- Understand how access is managed on AWS
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| `<dd/mm>` | `<fill in>` | `<fill in>` |
+| 17/10 - 23/10 | Studied IAM users, groups, roles and policies. | AWS IAM |
+| 17/10 - 23/10 | Studied the least privilege principle and MFA. | IAM best practices |
 
 ## Results
 
-- `<fill in>`
+- I understand the difference between users, roles and policies. I used this later for the project permissions.

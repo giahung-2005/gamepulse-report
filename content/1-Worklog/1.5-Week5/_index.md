@@ -6,22 +6,22 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-{{% notice warning %}}
-This week has no description yet. Fill in the objectives, tasks and results from your own notes, then remove this box.
-{{% /notice %}}
-
 **07/11/2026 - 13/11/2026**
 
 ## Week objectives
 
-- `<fill in>`
+- Study relational databases on AWS
+- Get familiar with Docker
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| `<dd/mm>` | `<fill in>` | `<fill in>` |
+| 07/11 - 13/11 | Studied Amazon RDS and PostgreSQL. | Amazon RDS |
+| 07/11 - 13/11 | Reviewed SQL, primary keys, foreign keys and table design. | PostgreSQL |
+| 07/11 - 13/11 | Studied Docker images and containers. | Docker |
 
 ## Results
 
-- `<fill in>`
+- I reviewed table design for the project database.
+- I understand the difference between an image and a container.

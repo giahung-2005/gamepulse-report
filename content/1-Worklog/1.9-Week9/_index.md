@@ -6,22 +6,21 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-{{% notice warning %}}
-This week has no description yet. Fill in the objectives, tasks and results from your own notes, then remove this box.
-{{% /notice %}}
-
 **05/12/2026 - 11/12/2026**
 
 ## Week objectives
 
-- `<fill in>`
+- Plan the Admin Dashboard: roles, permissions and audit log
 
 ## Tasks completed during the week
 
 | Date | Task | Reference / evidence |
 | --- | --- | --- |
-| `<dd/mm>` | `<fill in>` | `<fill in>` |
+| 05/12 - 11/12 | Planned the three roles: Viewer, Operator and Admin. | Project planning documents |
+| 05/12 - 11/12 | Studied how to limit a database user to one schema. | PostgreSQL privileges |
+| 05/12 | Attended the NTQ x AWS FCAJ Community Meetup at the AWS Office in Hanoi. | [Event 4.1](../../4-eventparticipated/4.1-event1/) |
 
 ## Results
 
-- `<fill in>`
+- I had a plan for the roles and database permissions before building.
+- I heard how engineers design systems and bring them to production on AWS.

@@ -6,10 +6,6 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-The week pages below are templates. Only weeks 10 and 11 contain rows backed by project evidence. Fill in the rest from your own notes.
-{{% /notice %}}
-
 This journal covers the internship from **October 10, 2026 to December 30, 2026**.
 
 **Week 1** (10/10 - 16/10): [Week 1](1.1-week1/)

@@ -6,6 +6,6 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-No events are listed because none are recorded in the project files. Add one page per event here (name, date, what you learned).
-{{% /notice %}}
+| Event | Date | Location | Role |
+| --- | --- | --- | --- |
+| [NTQ x AWS FCAJ Community Meetup](4.1-event1/) | 05/12/2026 | AWS Office, Hanoi | Attendee |

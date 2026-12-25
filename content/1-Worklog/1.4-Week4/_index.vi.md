@@ -6,22 +6,20 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-{{% notice warning %}}
-Tuần này chưa có mô tả. Hãy điền mục tiêu, công việc và kết quả từ ghi chép của bạn, rồi xoá khung này.
-{{% /notice %}}
-
 **31/10/2026 - 06/11/2026**
 
 ## Mục tiêu tuần
 
-- `<điền vào>`
+- Tìm hiểu lưu trữ, giám sát và kiểm soát chi phí
 
 ## Công việc đã thực hiện
 
 | Ngày | Công việc | Tài liệu / bằng chứng |
 | --- | --- | --- |
-| `<dd/mm>` | `<điền vào>` | `<điền vào>` |
+| 31/10 - 06/11 | Tìm hiểu bucket, object và phân quyền trong Amazon S3. | Amazon S3 |
+| 31/10 - 06/11 | Tìm hiểu CloudWatch và AWS Budgets. | CloudWatch, AWS Budgets |
 
 ## Kết quả
 
-- `<điền vào>`
+- Hiểu cách S3 tổ chức dữ liệu theo bucket và object.
+- Biết cách theo dõi tài nguyên và chi phí trên AWS.
